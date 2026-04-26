@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:note/scr/home_page.dart';
+import 'package:note/scr/home/home_view.dart';
+import 'package:note/theme/colors.dart';
 import 'package:window_manager/window_manager.dart';
 
 void main() async {
@@ -28,6 +29,16 @@ class MainApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(debugShowCheckedModeBanner: false, home: HomePage());
+    return MaterialApp(
+      debugShowCheckedModeBanner: false,
+      theme: ThemeData(
+        textTheme: ThemeData.light().textTheme.apply(
+          fontFamily: "Nunito",
+          bodyColor: AppColors.textPrimary,
+          displayColor: AppColors.textPrimary,
+        ),
+      ),
+      home: HomeView(),
+    );
   }
 }

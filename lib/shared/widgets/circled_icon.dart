@@ -16,11 +16,14 @@ class CircledIcon extends StatelessWidget {
       alignment: Alignment.center,
       decoration: BoxDecoration(
         shape: BoxShape.circle,
-        color: AppColors.neutral[50],
+        color: AppColors.neutral.shade50,
       ),
       child: SvgPicture.asset(
         icon,
-        colorFilter: ColorFilter.mode(AppColors.neutral[900]!, BlendMode.srcIn),
+        colorFilter: ColorFilter.mode(
+          AppColors.neutral.shade900,
+          BlendMode.srcIn,
+        ),
       ),
     );
   }

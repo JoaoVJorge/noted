@@ -25,12 +25,16 @@ class ClickableCircledIcon extends StatelessWidget {
         alignment: Alignment.center,
         decoration: BoxDecoration(
           shape: BoxShape.circle,
-          color: isSelected ? AppColors.colorfull[900] : AppColors.neutral[50],
+          color: isSelected
+              ? AppColors.colorfull.shade900
+              : AppColors.neutral.shade50,
         ),
         child: SvgPicture.asset(
           icon,
           colorFilter: ColorFilter.mode(
-            isSelected ? AppColors.neutral[50]! : AppColors.colorfull[900]!,
+            isSelected
+                ? AppColors.neutral.shade50
+                : AppColors.colorfull.shade900,
             BlendMode.srcIn,
           ),
         ),
